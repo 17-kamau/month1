@@ -1,0 +1,106 @@
+.uber-button{
+    background-color: black;
+    color: white;
+    border: none;
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+    transition: opacity 0.5s;
+}
+.uber-button:hover{
+    opacity: 0.8;
+}
+.uber-button:active{
+    opacity: 0.5;
+}
+.buy{
+    background-color: rgb(255,164,28);
+    width: 110px;
+    height: 36px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: opacity 0.40s, box-shadow 0.30s;
+}
+.buy:hover{
+    opacity: 0.9;
+    box-shadow: 10px 5px 10px goldenrod;
+}
+.buy:active{
+    opacity: 0.7;
+}
+.amazon-button{
+    background-color: rgb(255,216,20);
+    height: 36px;
+    width: 160px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+}
+.github-button{
+    background-color: rgb(46,164,79);
+    height: 36px;
+    width: 100px;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+.start-button{
+    background-color: rgb(121,82,179);
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    height: 36px;
+    width: 90px;
+    transition: opacity 0.30s;
+}
+.start-button:hover{
+    opacity: 0.8;
+}
+.download-button{
+    background-color: white;
+    height: 36px;
+    width: 100px;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 1px;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: background-color 0.30s, color 0.30s;
+}
+.download-button:hover{
+    background-color: rgb(181, 179, 179);
+    color: white;
+}
+.apply-button{
+    background-color: rgb(10,102,194);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+.apply-button:hover{
+    opacity: 2;
+}
+.save-button{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(10,102,194);
+    margin-left: 8px;
+    border-radius: 20px;
+    padding: 10px 25px;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+}
+.save-button:hover{
+    box-shadow: 2px 2px 15px rgb(166, 166, 234);
+}
+.save-button:active{
+    opacity: 0.8;
+}
