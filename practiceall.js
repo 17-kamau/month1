@@ -81,16 +81,7 @@ const friendThree={
 }
 people.friend.push(friendOne,friendTwo,friendThree)
 console.log(people.friend)
-/*Manipulate your array using various methods, such as pop(), push(), shift(), and 
-unshift(), and transform it into the following:
-["FIRST", "Svekis", "MIDDLE", "hello World", "LAST"]
-You can take the following steps, or adopt your own approach:
-• Remove the first item and the last item.
-• Add FIRST to the start of the array.
-• Assign hello World to the fourth item value.
-• Assign MIDDLE to the third index value.
-• Add LAST to the last position in the array.
-• Output it to the console.*/
+
 const theList = ['Laurence', 'Svekis', true, 35, null, undefined, 
 {test: 'one', score: 55}, ['one', 'two']];
 console.log(theList)
@@ -104,3 +95,36 @@ theList.splice(2,1)
 theList.splice(4,1)
 theList.splice(4,1)
 console.log(theList)
+
+/*1. Create an array to hold an inventory of store items.
+2. Create three items, each having the properties of name, model, cost, and 
+quantity.
+3. Add all three objects to the main array using an array method, and then log 
+the inventory array to the console.
+4. Access the quantity element of your third item, and log it to the console. 
+Experiment by adding and accessing more elements within your data 
+structure.*/
+let items=[
+]
+const item1={
+    name:"Oraimo",
+    model:"Oraimo Noice canceller bud",
+    cost:2500,
+    quantity:20
+}
+const item2={
+    name:"JBL",
+    model:"classic headphone",
+    cost:1000,
+    quantity:10
+}
+const item3={
+    name:"AKG",
+    model:"Earphone",
+    cost:2000,
+    quantity:30
+}
+items.push(item1,item2,item3);
+console.log(items);
+let quantityAtItemThree=items[2].quantity;
+console.log(quantityAtItemThree);
