@@ -128,3 +128,4 @@ items.push(item1,item2,item3);
 console.log(items);
 let quantityAtItemThree=items[2].quantity;
 console.log(quantityAtItemThree);
+
