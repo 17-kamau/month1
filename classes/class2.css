@@ -62,12 +62,8 @@ p{
 }
 .card2-display{
     display: block;
-    background-color: aliceblue;
-    border-radius: 10px;
     margin-bottom: 16px;
     margin-top: 10px;
-    overflow: auto;
-    padding: 10px;
 }
 .imagediv2{
     display: inline-block;
@@ -86,7 +82,7 @@ p{
 .text-info1{
     display: inline-block;
     vertical-align: top;
-    padding: 10px;
+    width: 260px;
 }
 .text{
     color: #0f0f0f;
@@ -102,6 +98,6 @@ p{
 }
 .stats{
     color: #606060;
-    font-size: 16px;
+    font-size: 12px;
 }
 
