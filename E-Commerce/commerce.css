@@ -67,12 +67,13 @@ p{
 .search{
     width: 100%;
     height: 36px;
+    min-width: 100px;
 }
 .button-div{
     display: flex;
 }
 .button-search{
-    background-color: #166fe5;
+
     border-radius: 5px;
     border: none;
     height: 40px;
@@ -88,12 +89,12 @@ p{
     width: 200px;
     align-items: center;
     justify-content: space-between;
-    background-color: antiquewhite;
     margin-left: 5px;
 }
 .cart{
     position: relative;
     display: flex;
+    margin-right: 5px;
 }
 .cart-no{
     position: absolute;
@@ -166,6 +167,7 @@ p{
 }
 .price{
     color: #1877f2;
+    font-weight: bold;
 }
 .button{
     color: white;
@@ -181,19 +183,19 @@ p{
 }
 .sidebar{
     position: fixed;
-    display: grid;
-    grid-template-rows: 1fr;
-    row-gap: 5px;
+    display: block;
     width: 150px;
     left: 0;
     bottom: 0;
     top: 70px;
-    background-color: lightcyan
 }
 .allproducts{
     display: flex;
+    padding-left: 10px;
     align-items: center;
     cursor: pointer;
+    height: 40px;
+    transition: color 0.08s;
 }
 .allproducts:hover{
     color: #166fe5;
@@ -201,3 +203,7 @@ p{
 .div-icon{
     margin-right: 8px;
 }
+.div-text{
+    font-size: 12px;
+}
+
