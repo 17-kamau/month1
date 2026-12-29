@@ -1,0 +1,57 @@
+body{
+    background-color: #f9fafb;
+}
+.card1{
+    background-color: white;
+    display: inline-block;
+    padding: 16px;
+    border-radius: 10px;
+    border-color: #e5e7eb;
+    box-shadow:0 4px 12px rgb(0,0,0,0.08);
+    border-style: solid;
+    border-width: 2px;
+}
+.imagediv{
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 12px;
+}
+p{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family:Arial;
+}
+.card1-info{
+vertical-align: top;
+display: inline-block;
+}
+.image1{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.rex{
+   
+    color: #111827;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.friends{
+  
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+.Button-add-friend{
+    background-color: #1177f2;
+    color: white;
+    border-style: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 8px 16px;
+    transition: background-color 0.15s;
+}
+.Button-add-friend:hover{
+    background-color: #116fe5;
+}

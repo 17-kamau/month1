@@ -1,0 +1,29 @@
+button{
+    padding: 20px 20px;
+    background-color: rgb(156, 150, 150);
+    margin-left: 10px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    opacity: 0.8;
+}
+.calculator{
+    background-color: white;
+    padding: 20px 20px;
+    width: 280px;
+    border: 5px;
+    border-color: #c7c0c0;
+    border-style: solid;
+
+}
+.inputtable{
+    width: 250px;
+    background-color: white;
+    margin-bottom: 10px;
+    height: 50px;
+}

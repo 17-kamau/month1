@@ -1,0 +1,81 @@
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 16px;
+}
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.main{
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    display: block;
+}
+.imagediv{
+    position: relative;
+}
+.discount{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ef4444;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+}
+.fav-icon{
+    background-color: white;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    cursor: pointer;
+
+}
+.image{
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
+.content{
+    padding: 14px;
+}
+.text{
+    color: #111827;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+.price{
+    color: #1877f2;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.button{
+    width: 100%;
+    color: white;
+    background-color: #1877f2;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: box-shadow 0.15s, opacity 0.15s;
+}
+.button:hover{
+    opacity: 0.9;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}

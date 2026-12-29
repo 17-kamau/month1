@@ -1,0 +1,41 @@
+.main-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+}
+.image{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    object-fit: cover;
+    margin-bottom: 10px;
+  aspect-ratio: 16/9;
+}
+.main1{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+.image-icon{
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.text{
+    color: #0f0f0f;
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 8px;
+}
+.author,
+.stats{
+    color: #606060;
+    font-size:12px;
+    margin-bottom: 4px;
+}

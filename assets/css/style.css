@@ -1,3 +1,91 @@
+p{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.macbook{
+    margin-top: 10px;
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.charge{
+    font-family: Arial;
+    font-size: 35px;
+    font-weight: bold;
+}
+.from{
+    font-family: Arial;
+    font-size: 15px;
+}
+.shopping{
+    font-family: Arial;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.apple{
+    font-family: Arial;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.learn{
+    color: blue;
+    cursor: pointer;
+    margin-top: 0;
+    margin-bottom: 0;
+    text-align: center;
+}
+.learn:hover{
+    text-decoration: underline;
+}
+.html{
+    font-family: Verdana;
+    font-weight: bold;
+    font: 30px;
+    margin-bottom: 4px;
+    text-align: left;
+}
+.pro{
+    color: rgb(149, 149, 149);
+    text-align: left;
+    font-family: verdana;
+    margin-bottom: 10px;
+}
+.text{
+    font-family: verdana;
+    font-size: 15px;
+    text-align: left;
+    margin-bottom: 15px;
+}
+.tohana{
+    font-size: 30px;
+    font-family: tahoma;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.sales1{
+    font-family: Arial;
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+.sales2{
+    font-family: Arial;
+    font-style: italic;
+    color: red;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+.div-container{
+    background-color: whitesmoke;
+    padding: 10px 10px;
+    width: 450px;
+    text-align: center;
+}
 .uber-button{
     background-color: black;
     color: white;
@@ -15,8 +103,8 @@
 }
 .buy{
     background-color: rgb(255,164,28);
-    width: 110px;
-    height: 36px;
+    padding: 10px 30px;
+    margin-top: 10px;
     border: none;
     border-radius: 18px;
     cursor: pointer;
@@ -52,6 +140,7 @@
     border-radius: 5px;
     color: white;
     font-weight: bold;
+    text-align: left;
     border: none;
     cursor: pointer;
     height: 36px;
