@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Month 1 Learning Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#top" aria-label="Month 1 Learning Lab home">
+            <span class="brand-mark">M1</span>
+            <span>Learning Lab</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#buttons">Buttons</a>
+            <a href="#friends">People</a>
+            <a href="#videos">Videos</a>
+            <a href="#products">Products</a>
+        </nav>
+        <button class="cart-summary" type="button" aria-label="Items in cart">
+            Cart <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">HTML, CSS and JavaScript practice</p>
+                <h1>My month-one <span>web workshop</span></h1>
+                <p class="hero-copy">A collection of layouts, components and interactions brought together into one responsive page.</p>
+                <a class="hero-button" href="#products">Explore the work</a>
+            </div>
+            <div class="hero-grid" aria-label="Learning topics">
+                <div class="topic-card"><strong>01</strong><span>HTML structure</span></div>
+                <div class="topic-card"><strong>02</strong><span>CSS layouts</span></div>
+                <div class="topic-card"><strong>03</strong><span>JavaScript</span></div>
+                <div class="topic-card"><strong>04</strong><span>Responsive UI</span></div>
+            </div>
+        </section>
+
+        <section class="section" id="buttons">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Component practice</p>
+                    <h2>Button styles</h2>
+                </div>
+            </div>
+            <div class="button-showcase">
+                <button class="demo-button demo-uber">Request now</button>
+                <button class="demo-button demo-github">Sign up</button>
+                <button class="demo-button demo-download">Download</button>
+                <button class="demo-button demo-linkedin">Apply now</button>
+                <button class="demo-button demo-buy">Buy now</button>
+            </div>
+        </section>
+
+        <section class="section" id="friends">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Cards and profiles</p>
+                    <h2>People you may know</h2>
+                </div>
+            </div>
+            <div class="friend-grid">
+                <article class="friend-card">
+                    <img src="E-Commerce/images/headphone1.jpg" alt="Portrait of Rex">
+                    <div class="friend-info">
+                        <h3>Rex</h3>
+                        <p>2 mutual friends</p>
+                        <button class="friend-button" type="button">Add friend</button>
+                    </div>
+                </article>
+                <article class="friend-card">
+                    <img src="E-Commerce/images/neckbud1.jpg" alt="Portrait of Mimi">
+                    <div class="friend-info">
+                        <h3>Mimi</h3>
+                        <p>3 mutual friends</p>
+                        <button class="friend-button" type="button">Add friend</button>
+                    </div>
+                </article>
+                <article class="friend-card">
+                    <img src="E-Commerce/images/radio1.jpg" alt="Portrait of Oliver">
+                    <div class="friend-info">
+                        <h3>Oliver</h3>
+                        <p>5 mutual friends</p>
+                        <button class="friend-button" type="button">Add friend</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="videos">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Grid layouts</p>
+                    <h2>Featured videos</h2>
+                </div>
+            </div>
+            <div class="video-grid">
+                <article class="video-card">
+                    <img src="E-Commerce/images/headphone2.jpg" alt="Person working on technology">
+                    <div class="video-meta">
+                        <img class="avatar" src="E-Commerce/images/headphone2.jpg" alt="">
+                        <div>
+                            <h3>Talking Tech and AI with Google CEO Sundar Pichai</h3>
+                            <p>Marques Brownlee</p>
+                            <p>3.4M views · 6 months ago</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="video-card">
+                    <img src="E-Commerce/images/radio2.jpg" alt="A comedy challenge in progress">
+                    <div class="video-meta">
+                        <img class="avatar" src="E-Commerce/images/radio2.jpg" alt="">
+                        <div>
+                            <h3>Try Not to Laugh Challenge #9</h3>
+                            <p>Markiplier</p>
+                            <p>19M views · 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="video-card">
+                    <img src="E-Commerce/images/neckbud3.jpg" alt="A moment from a TikTok story">
+                    <div class="video-meta">
+                        <img class="avatar" src="E-Commerce/images/neckbud3.jpg" alt="">
+                        <div>
+                            <h3>Crazy TikToks Taken Moments Before Disaster</h3>
+                            <p>SSSniperWolf</p>
+                            <p>12M views · 1 year ago</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="course-list">
+                <article class="course-row">
+                    <img src="E-Commerce/images/neckbud4.jpg" alt="HTML and CSS course">
+                    <div>
+                        <h3>HTML and CSS Full Course - Beginner to Pro</h3>
+                        <p>SuperSimpleDev</p>
+                        <p>12M views · 2 years ago</p>
+                    </div>
+                </article>
+                <article class="course-row">
+                    <img src="E-Commerce/images/neckbud5.jpg" alt="JavaScript course">
+                    <div>
+                        <h3>JavaScript Tutorial Full Course</h3>
+                        <p>SuperSimpleDev</p>
+                        <p>8.5M views · 1 year ago</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="products">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Positioning and grids</p>
+                    <h2>Tech essentials</h2>
+                </div>
+                <label class="search-field">
+                    <span class="sr-only">Search products</span>
+                    <input id="product-search" type="search" placeholder="Search products">
+                </label>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <article class="product-card" data-name="oraimo buds earbuds">
+                    <div class="product-image">
+                        <img src="E-Commerce/images/neckbud2.jpg" alt="Oraimo earbuds">
+                        <span class="discount">-20%</span>
+                        <button class="favorite" type="button" aria-label="Add Oraimo Buds to favorites">&hearts;</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Oraimo Buds</h3>
+                        <p>Price: KSh 2,500</p>
+                        <button class="add-cart" type="button">Add to cart</button>
+                    </div>
+                </article>
+                <article class="product-card" data-name="oraimo watch smartwatch">
+                    <div class="product-image">
+                        <img src="E-Commerce/images/headphone1.jpg" alt="Oraimo smart watch">
+                        <span class="discount">-20%</span>
+                        <button class="favorite" type="button" aria-label="Add Oraimo Watch to favorites">&hearts;</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Oraimo Watch</h3>
+                        <p>Price: KSh 3,500</p>
+                        <button class="add-cart" type="button">Add to cart</button>
+                    </div>
+                </article>
+                <article class="product-card" data-name="powerbank battery">
+                    <div class="product-image">
+                        <img src="E-Commerce/images/radio1.jpg" alt="Portable power bank">
+                        <span class="discount">-20%</span>
+                        <button class="favorite" type="button" aria-label="Add PowerBank to favorites">&hearts;</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>PowerBank</h3>
+                        <p>Price: KSh 2,000</p>
+                        <button class="add-cart" type="button">Add to cart</button>
+                    </div>
+                </article>
+                <article class="product-card" data-name="charger cable">
+                    <div class="product-image">
+                        <img src="E-Commerce/images/headphone2.jpg" alt="Phone charger">
+                        <span class="discount">-20%</span>
+                        <button class="favorite" type="button" aria-label="Add Charger to favorites">&hearts;</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Charger</h3>
+                        <p>Price: KSh 500</p>
+                        <button class="add-cart" type="button">Add to cart</button>
+                    </div>
+                </article>
+            </div>
+            <p class="empty-state" id="empty-state" hidden>No matching products found.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Month 1 Learning Lab</p>
+        <p>HTML · CSS · JavaScript</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
